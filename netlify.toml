@@ -20,3 +20,10 @@
   package = "netlify-plugin-hugo-cache-resources"
   [plugins.inputs]
     debug = true
+
+# tkrtkr.com is being retired (expires 2027-03-15); send all traffic to the new home
+[[redirects]]
+  from = "/*"
+  to = "https://takeruace.github.io/:splat"
+  status = 301
+  force = true
