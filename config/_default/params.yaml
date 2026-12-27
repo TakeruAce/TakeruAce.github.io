@@ -14,9 +14,9 @@ appearance:
 marketing:
   seo:
     site_type: Person
-    local_business_type: 'Reseach'
-    org_name: 'SonyCSL'
-    description: 'The highly-customizable Hugo Academic theme powered by Hugo Blox Builder. Easily create your personal academic website.'
+    local_business_type: 'Research'
+    org_name: 'SB Intuitions'
+    description: 'Takeru Hashimoto is a Research Scientist at SB Intuitions working on human-computer interaction, haptics, and human augmentation, including AI clones and embodied agents.'
     twitter: 'AceZeami'
   analytics:
     google_analytics: ''
